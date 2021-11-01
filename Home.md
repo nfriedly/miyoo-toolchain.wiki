@@ -25,7 +25,7 @@ so, running `FORCE_UNSAFE_CONFIGURE=1 make`
 
 // todo: add another user account. or maybe use the built-in "games" user?
 
-seems to download a log of stuff during the process, e.g. http://ftpmirror.gnu.org/binutils/binutils-2.35.1.tar.xz
+seems to download a log of stuff during the process, e.g. http://ftpmirror.gnu.org/binutils/binutils-2.35.1.tar.xz and https://cdn.kernel.org/pub/linux/kernel/v4.x/linux-4.14.200.tar.xz
 
 ## final collection of packages
 
